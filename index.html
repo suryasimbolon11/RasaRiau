@@ -15,21 +15,62 @@
 
 <div id="bar" class="fixed left-0 top-0 z-30 h-1 w-full origin-left scale-x-0 bg-gold"></div>
 
-<!-- HEADER / NAVBAR -->
-<header class="sticky top-0 z-20 border-b border-cream/20 bg-leaf px-5 md:px-12 lg:px-[72px]">
-  <div class="flex h-[72px] items-center justify-between gap-6">
-    <a href="index.html" class="font-display text-2xl font-black tracking-tight text-gold no-underline sm:text-3xl">RasaRiau</a>
+
+<!-- NAVBAR -->
+<header class="site-header sticky top-0 z-20 border-b border-cream/20 bg-leaf px-5 md:px-12 lg:px-[72px]">
+  <div class="flex min-h-[88px] flex-wrap items-center justify-between gap-4 py-4">
+
+    <!-- LOGO -->
+    <a href="index.html"
+       class="font-display text-3xl font-black tracking-tight text-gold no-underline md:text-4xl">
+      RasaRiau
+    </a>
+
+    <!-- MENU -->
     <nav aria-label="Navigasi utama">
-      <ul class="flex gap-4 md:gap-9">
-        <li><a href="index.html" class="border-b-2 border-transparent py-1 font-display italic transition hover:border-gold">Home</a></li>
-        <li><a href="pages/about.html" class="border-b-2 border-transparent py-1 font-display italic transition hover:border-gold">About</a></li>
-        <li><a href="pages/products.html" class="border-b-2 border-transparent py-1 font-display italic transition hover:border-gold">Products</a></li>
-        <li><a href="pages/testimonials.html" class="border-b-2 border-transparent py-1 font-display italic transition hover:border-gold">Testimonials</a></li>
-        <li><a href="pages/contact.html" class="hidden border-b-2 border-transparent py-1 font-display italic transition hover:border-gold sm:inline">Contact</a></li>
+      <ul class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 md:gap-x-8">
+
+        <li>
+          <a href="index.html" aria-current="page"
+             class="nav-link border-b-2 border-gold py-1 font-display text-base font-bold italic text-gold transition md:text-xl">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="pages/about.html"
+             class="nav-link border-b-2 border-transparent py-1 font-display text-base italic text-cream transition hover:border-gold hover:text-gold md:text-xl">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a href="pages/products.html"
+             class="nav-link border-b-2 border-transparent py-1 font-display text-base italic text-cream transition hover:border-gold hover:text-gold md:text-xl">
+            Products
+          </a>
+        </li>
+
+        <li>
+          <a href="pages/testimonials.html"
+             class="nav-link border-b-2 border-transparent py-1 font-display text-base italic text-cream transition hover:border-gold hover:text-gold md:text-xl">
+            Testimonials
+          </a>
+        </li>
+
+        <li>
+          <a href="pages/contact.html"
+             class="nav-link border-b-2 border-transparent py-1 font-display text-base italic text-cream transition hover:border-gold hover:text-gold md:text-xl">
+            Contact
+          </a>
+        </li>
+
       </ul>
     </nav>
+
   </div>
 </header>
+
 
 <main id="home">
   <!-- HERO SECTION -->

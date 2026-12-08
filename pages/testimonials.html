@@ -1,24 +1,27 @@
 
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Testimonials | RasaRiau</title>
 
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,800;0,9..144,900;1,9..144,400;1,9..144,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+  <!-- TAILWIND -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="../js/tailwind-config.js"></script>
+
+  <!-- CUSTOM CSS -->
+  <link rel="stylesheet" href="../css/style.css">
 
   <style>
-    body {
-      background-color: #0b3d2e;
-      color: #ffffff;
-      font-family: Georgia, serif;
-    }
-
-    .gold {
-      color: #ffb900;
-    }
-
     .testimonial-card {
       border: 1px solid #ffb900;
       background-color: #104534;
@@ -27,42 +30,87 @@
 
     .testimonial-card:hover {
       transform: translateY(-6px);
-      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
     }
   </style>
 </head>
 
-<body>
+<body class="bg-leaf text-cream font-body text-lg leading-[1.75] antialiased overflow-x-hidden">
 
-  <!-- NAVBAR -->
-  <nav class="border-b border-white/20">
-    <div class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-header sticky top-0 z-20 border-b border-cream/20 bg-leaf px-5 md:px-12 lg:px-[72px]">
 
-      <a href="../index.html" class="text-3xl font-bold gold">
+    <div class="flex min-h-[88px] flex-wrap items-center justify-between gap-4 py-4">
+
+      <!-- LOGO -->
+      <a href="../index.html"
+         class="font-display text-3xl font-black tracking-tight text-gold no-underline md:text-4xl">
         RasaRiau
       </a>
 
-      <div class="flex flex-wrap gap-6 text-lg italic">
-        <a href="../index.html" class="hover:text-yellow-400">Home</a>
-        <a href="about.html" class="hover:text-yellow-400">About</a>
-        <a href="products.html" class="hover:text-yellow-400">Products</a>
-        <a href="testimonials.html" class="gold font-bold">Testimonials</a>
-        <a href="contact.html" class="hover:text-yellow-400">Contact</a>
-      </div>
+      <!-- NAVIGATION -->
+      <nav aria-label="Navigasi utama">
+        <ul class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 md:gap-x-8">
+
+          <!-- HOME -->
+          <li>
+            <a href="../index.html"
+               class="nav-link border-b-2 border-transparent py-1 font-display text-base italic text-cream transition hover:border-gold hover:text-gold md:text-xl">
+              Home
+            </a>
+          </li>
+
+          <!-- ABOUT -->
+          <li>
+            <a href="about.html"
+               class="nav-link border-b-2 border-transparent py-1 font-display text-base italic text-cream transition hover:border-gold hover:text-gold md:text-xl">
+              About
+            </a>
+          </li>
+
+          <!-- PRODUCTS -->
+          <li>
+            <a href="products.html"
+               class="nav-link border-b-2 border-transparent py-1 font-display text-base italic text-cream transition hover:border-gold hover:text-gold md:text-xl">
+              Products
+            </a>
+          </li>
+
+          <!-- TESTIMONIALS ACTIVE -->
+          <li>
+            <a href="testimonials.html"
+               aria-current="page"
+               class="nav-link border-b-2 border-gold py-1 font-display text-base font-bold italic text-gold transition md:text-xl">
+              Testimonials
+            </a>
+          </li>
+
+          <!-- CONTACT -->
+          <li>
+            <a href="contact.html"
+               class="nav-link border-b-2 border-transparent py-1 font-display text-base italic text-cream transition hover:border-gold hover:text-gold md:text-xl">
+              Contact
+            </a>
+          </li>
+
+        </ul>
+      </nav>
 
     </div>
-  </nav>
+  </header>
 
 
-  <!-- HEADER -->
-  <main class="max-w-7xl mx-auto px-6 py-16">
+  <!-- ================= MAIN CONTENT ================= -->
+  <main class="min-h-[70vh] max-w-7xl mx-auto px-5 py-12 md:px-12 md:py-16 lg:px-[72px]">
 
-    <div class="border-t-4 border-yellow-400 pt-5 mb-12">
-      <p class="italic text-lg text-gray-300">
+    <!-- HEADER -->
+    <div class="border-t-[3px] border-gold pt-5 mb-12">
+
+      <p class="font-display italic text-lg text-cream/80">
         Cerita pelanggan
       </p>
 
-      <h1 class="text-5xl md:text-7xl font-bold gold mt-8 mb-8">
+      <h1 class="font-display text-5xl md:text-7xl font-black text-gold mt-8 mb-8">
         Testimoni RasaRiau.
       </h1>
 
@@ -71,15 +119,19 @@
         kelezatan dan kekayaan kuliner tradisional Riau.
         Berikut contoh tampilan ulasan pelanggan RasaRiau.
       </p>
+
     </div>
 
 
-    <!-- TESTIMONI -->
+    <!-- ================= TESTIMONIAL CARDS ================= -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
 
       <!-- CARD 1 -->
       <div class="testimonial-card p-7 rounded-lg">
-        <div class="gold text-2xl mb-5">★★★★★</div>
+
+        <div class="text-gold text-2xl mb-5">
+          ★★★★★
+        </div>
 
         <p class="text-lg italic leading-relaxed">
           "Bolu Kemojo punya cita rasa yang khas dan menarik.
@@ -87,15 +139,25 @@
         </p>
 
         <div class="border-t border-white/30 mt-6 pt-5">
-          <h3 class="text-xl font-bold gold">Nadia</h3>
-          <p class="text-sm mt-2">Produk: Bolu Kemojo</p>
+
+          <h3 class="text-xl font-bold text-gold">
+            Nadia
+          </h3>
+
+          <p class="text-sm mt-2">
+            Produk: Bolu Kemojo
+          </p>
+
         </div>
       </div>
 
 
       <!-- CARD 2 -->
       <div class="testimonial-card p-7 rounded-lg">
-        <div class="gold text-2xl mb-5">★★★★★</div>
+
+        <div class="text-gold text-2xl mb-5">
+          ★★★★★
+        </div>
 
         <p class="text-lg italic leading-relaxed">
           "Lempuk durian menjadi salah satu makanan khas
@@ -103,15 +165,25 @@
         </p>
 
         <div class="border-t border-white/30 mt-6 pt-5">
-          <h3 class="text-xl font-bold gold">Aulia</h3>
-          <p class="text-sm mt-2">Produk: Lempuk Durian</p>
+
+          <h3 class="text-xl font-bold text-gold">
+            Aulia
+          </h3>
+
+          <p class="text-sm mt-2">
+            Produk: Lempuk Durian
+          </p>
+
         </div>
       </div>
 
 
       <!-- CARD 3 -->
       <div class="testimonial-card p-7 rounded-lg">
-        <div class="gold text-2xl mb-5">★★★★★</div>
+
+        <div class="text-gold text-2xl mb-5">
+          ★★★★★
+        </div>
 
         <p class="text-lg italic leading-relaxed">
           "Keripik sagu cocok dijadikan camilan.
@@ -119,17 +191,25 @@
         </p>
 
         <div class="border-t border-white/30 mt-6 pt-5">
-          <h3 class="text-xl font-bold gold">Rizky</h3>
-          <p class="text-sm mt-2">Produk: Keripik Sagu</p>
+
+          <h3 class="text-xl font-bold text-gold">
+            Rizky
+          </h3>
+
+          <p class="text-sm mt-2">
+            Produk: Keripik Sagu
+          </p>
+
         </div>
       </div>
 
     </div>
 
 
-    <!-- PENUTUP -->
-    <div class="mt-16 border border-yellow-400 p-8 rounded-lg text-center">
-      <h2 class="text-3xl font-bold gold mb-4">
+    <!-- ================= CLOSING SECTION ================= -->
+    <div class="mt-16 border border-gold p-8 rounded-lg text-center">
+
+      <h2 class="font-display text-3xl font-bold text-gold mb-4">
         Yuk, Kenali Kuliner Khas Riau!
       </h2>
 
@@ -139,20 +219,31 @@
       </p>
 
       <a href="products.html"
-         class="inline-block bg-yellow-400 text-green-950 font-bold px-8 py-4 hover:bg-yellow-300">
+         class="inline-block bg-gold text-leaf font-bold px-8 py-4 hover:bg-yellow-300 transition">
         Lihat Produk
       </a>
+
     </div>
 
   </main>
 
 
-  <!-- FOOTER -->
-  <footer class="border-t border-white/20 py-7 text-center">
-    <p class="text-gray-300">
-      © 2026 RasaRiau. Mengenalkan Cita Rasa Khas Riau.
-    </p>
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-gold px-5 py-7 text-leaf md:px-12 lg:px-[72px]">
+
+    <div class="border-t-[3px] border-leaf pt-4 text-center">
+
+      <p>
+        © 2026 RasaRiau. Mengenalkan Cita Rasa Khas Riau.
+      </p>
+
+    </div>
+
   </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="../js/script.js"></script>
 
 </body>
 </html>
